@@ -1,0 +1,5 @@
+build/
+cmake-build-debug/
+.idea
+cmake-build-debug-mingw-2/
+.vscode
