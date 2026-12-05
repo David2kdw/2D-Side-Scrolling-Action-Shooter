@@ -4,10 +4,10 @@
 - **Team name:** The Reincarnation
 - **Game name:** Tales of the Magic: Quarantine
 - **Team members:**
-    - Zheng Xu (25567520)
-    - Luocheng Shi (64544398)
-    - Zekai Yu (11545811)
-    - Muzhi Li (95581567)
+    - Zheng Xu
+    - Luocheng Shi
+    - Zekai Yu
+    - Muzhi Li
 
 ### Concept & Setting
 
